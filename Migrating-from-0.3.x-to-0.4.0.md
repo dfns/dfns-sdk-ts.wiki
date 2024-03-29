@@ -1,6 +1,4 @@
-# Migrating from 0.3.x to 0.4.0
-
-## `WebAuthnSigner`
+# `WebAuthnSigner`
 
 * the `WebAuthnSigner` is renamed and moved from `@dfns/sdk-webauthn` to `@dfns/sdk-browser`
 * `rpid` is removed from the signer configuration and returned in the action challenge
@@ -35,7 +33,7 @@ const assertion = await webauthn.sign(challenge)
 
 see the [complete example](https://github.com/dfns/dfns-sdk-ts/blob/0.4.0/examples/sdk/auth-delegated/web/src/pages/Wallets.tsx#L61-L65) in the tutorial application.
 
-## `PasskeysSigner`
+# `PasskeysSigner`
 
 * `rpid` is removed from the signer configuration and returned in the action challenge
 * type definition for `sign` is changed to signing the whole action challenge response
@@ -69,7 +67,7 @@ const assertion = await passkeys.sign(challenge)
 
 see the [complete example](https://github.com/dfns/dfns-sdk-ts/blob/0.4.0/examples/sdk/auth-delegated/mobile/screens/Wallets.tsx#L63-L69) in the tutorial application.
 
-## `AsymmetricKeySigner` and `AwsKmsKeySigner`
+# `AsymmetricKeySigner` and `AwsKmsKeySigner`
 
 * `origin` and `crossOrigin` are deprecated and removed from the signer configuration
 * type definition for `sign` is changed to signing the whole action challenge response. Because the user action signing flow is handled internally by the SDK for server side signing, no change to developer code.
